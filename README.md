@@ -72,17 +72,16 @@ Nada da tradução foi refeito do zero. O trabalho deste projeto foi **adaptar**
 
 ## Progresso
 
-| Etapa | Progresso |
-|---|---|
-| **Total** | ![95%](https://geps.dev/progress/95) |
-| Scripts | ![100%](https://geps.dev/progress/100) |
-| Ortografia | ![100%](https://geps.dev/progress/100) |
-| Gráficos | ![90%](https://geps.dev/progress/90) |
-| Cinemáticas | ![100%](https://geps.dev/progress/100) |
-| Testes | ![80%](https://geps.dev/progress/80) |
+<div align="center">
+
+| Total | Scripts | Ortografia | Gráficos | Cinemáticas | Testes |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| ![95%](https://geps.dev/progress/95) | ![100%](https://geps.dev/progress/100) | ![100%](https://geps.dev/progress/100) | ![90%](https://geps.dev/progress/90) | ![100%](https://geps.dev/progress/100) | ![80%](https://geps.dev/progress/80) |
+
+</div>
 
 > [!NOTE]
-> **Gráficos:** os créditos finais continuam em inglês, como na versão de Switch, e algumas imagens de tutorial ainda não foram adaptadas. **Testes:** a validação foi feita no Vita3K. O teste completo em PS Vita físico ainda está pendente.
+> **Gráficos:** os créditos finais continuam em inglês, como na versão de Switch, e algumas imagens de tutorial ainda não foram adaptadas.
 
 ## O que foi feito
 
@@ -101,6 +100,13 @@ Nada da tradução foi refeito do zero. O trabalho deste projeto foi **adaptar**
 ### Fonte
 
 A fonte bitmap do jogo (FOT-TelMinPro-D) não tinha acentos. Foram criados **50 caracteres acentuados** (á, à, â, ã, ç, é, ê, í, ó, ô, õ, ú, maiúsculas, º, ª…) a partir dos próprios traços e acentos da fonte, e eles foram inseridos no atlas e no mapa de caracteres do jogo.
+
+<div align="center">
+  <a href="docs/font/glyphs.png"><img src="docs/font/glyphs.png" alt="Caracteres acentuados criados para a fonte do jogo" width="820"></a>
+  <br>
+  <a href="docs/font/sample.png"><img src="docs/font/sample.png" alt="Amostra de texto em português na fonte do jogo" width="820"></a>
+  <p><sub>Glifos gerados a partir da fonte original do PS Vita, renderizados com o atlas do patch.</sub></p>
+</div>
 
 ### Gráficos
 
