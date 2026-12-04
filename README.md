@@ -68,7 +68,7 @@ Nada da tradução foi refeito do zero. O trabalho deste projeto foi **adaptar**
 </tr>
 </table>
 
-<sub>Capturas no Vita3K a 960 × 544.</sub>
+<sub>Capturas feitas pelo PS Vita FAT. Resolução nativa de 960 × 544.</sub>
 
 ## Progresso
 
